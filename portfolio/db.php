@@ -1,8 +1,8 @@
 <?php
 $host = "localhost"; 
-$user = "root";       // your MySQL username
-$pass = "";           // your MySQL password
-$db   = "jahanzeb_college";   // ✅ your existing DB
+$user = "root";       
+$pass = "";           
+$db   = "jahanzeb_college";   
 
 $conn = new mysqli($host, $user, $pass, $db);
 

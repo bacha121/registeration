@@ -15,6 +15,8 @@
         button:hover { background: #0055aa; }
         .nav-btn { background: #444; margin-top: 10px; }
         .nav-btn:hover { background: #222; }
+        .logout { margin-top: 20px; padding: 12px 20px; border: none; border-radius: 5px; background: #003366; color: white; font-size: 16px; cursor: pointer; }
+
     </style>
 </head>
 <body>
@@ -48,6 +50,8 @@
         </form>
         <form action="students_list.php" method="get">
             <button type="submit" class="nav-btn">View Registered Students</button>
+            <a href="logout.php" class="logout">Logout</a>
+
         </form>
     </div>
 </body>
